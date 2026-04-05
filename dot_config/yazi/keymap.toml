@@ -1,0 +1,17 @@
+# Yazi 快捷键配置
+# 文档: https://yazi-rs.github.io/docs/configuration/keymap
+
+# 输入模式的快捷键
+[input]
+
+# 管理模式的快捷键
+[manager]
+
+# 预览模式的快捷键
+[preview]
+
+# 选择模式的快捷键
+[pick]
+
+# 确认模式的快捷键
+[confirm]

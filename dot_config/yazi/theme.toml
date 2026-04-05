@@ -1,0 +1,6 @@
+# Yazi 主题配置
+# 使用 catppuccin-mocha 主题
+
+[flavor]
+light = "catppuccin-mocha"
+dark = "catppuccin-mocha"
